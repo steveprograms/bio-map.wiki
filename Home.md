@@ -1,7 +1,5 @@
 # bio-map: Getting Started
 
-## Start here
-
 This wiki page takes you from fresh computer to running bio-map on your own machine, then through making and sharing code changes.
 
 **What needs to be installed**
