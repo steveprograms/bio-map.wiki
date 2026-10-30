@@ -250,20 +250,20 @@ The public site, [bio-risk-map.vercel.app](https://bio-risk-map.vercel.app), is 
 
 (Same for Mac and Windows unless noted)
 
-| Go to the project | Mac: `cd ~/Documents/code/bio-map` · Windows: `cd $HOME\Documents\code\bio-map` |
-| Open it in VS Code | `code .` |
-| Install or update packages | `npm install` |
-| Start the app (then open localhost:3000) | `npm run dev` |
-| Stop the app | **Ctrl + C** in its terminal |
-| Run unit tests / browser tests / full build | `npm test` · `npm run test:e2e` · `npm run build` |
-| Get the latest `main` | `git switch main` then `git pull` |
-| Start a new branch | `git switch -c feature/short-name` |
-| See what changed | `git status` · `git diff` |
-| Commit everything | `git add -A` then `git commit -m "What changed"` |
-| Push (first time on a branch) | `git push -u origin feature/short-name` |
-| Push (after that) | `git push` |
-| Open a pull request | `gh pr create --fill --base main` |
-| Bring `main` into your branch | `git pull origin main` |
-| Delete a merged branch | `git branch -d feature/short-name` |
-| List your branches (current one starred) | `git branch` |
+| Go to the project | Mac: `cd ~/Documents/code/bio-map` · Windows: `cd $HOME\Documents\code\bio-map` | 
+| Open it in VS Code | `code .` | 
+| Install or update packages | `npm install` | 
+| Start the app (then open localhost:3000) | `npm run dev` | 
+| Stop the app | **Ctrl + C** in its terminal | 
+| Run unit tests / browser tests / full build | `npm test` · `npm run test:e2e` · `npm run build` | 
+| Get the latest `main` | `git switch main` then `git pull` | 
+| Start a new branch | `git switch -c feature/short-name` | 
+| See what changed | `git status` · `git diff` | 
+| Commit everything | `git add -A` then `git commit -m "What changed"` | 
+| Push (first time on a branch) | `git push -u origin feature/short-name` | 
+| Push (after that) | `git push` | 
+| Open a pull request | `gh pr create --fill --base main` | 
+| Bring `main` into your branch | `git pull origin main` | 
+| Delete a merged branch | `git branch -d feature/short-name` | 
+| List your branches (current one starred) | `git branch` | 
 | Show recent commits | `git log --oneline -10` |
