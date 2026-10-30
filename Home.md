@@ -7,20 +7,32 @@ This wiki page takes you from fresh computer to running bio-map on your own mach
 **What needs to be installed**
 
 | Terminal (Mac) or PowerShell (Windows)<br>(You can use GitHub desktop instead of typing commands into your terminal) | Typing commands |
+
 | Git | Tracking every change to the code and syncing with GitHub |
+
 | Node.js (includes npm) | Running the app and installing its packages |
+
 | VS Code | Reading and editing the code |
+
 | A GitHub account | Where the shared copy of the code lives |
+
 
 **Good terms to know**
 
 | Repository (repo) | The project folder, with its full history. The shared copy lives on GitHub. |
+
 | Clone | Download your own working copy of the repo. |
+
 | Branch | A separate line of work, so your changes don't affect anyone else's until they're reviewed. The main line is called `main`. |
+
 | Commit | A save point: a set of changes with a short message saying what and why. |
+
 | Push / pull | Send your commits up to GitHub / bring others' commits down to your copy. |
+
 | Pull request (PR) | A request to merge your branch into `main`, where others can review it. |
+
 | `localhost:3000` | The app running on your own computer, viewable only by you in your browser. |
+
 
 In the commands below, type or paste the text in the grey boxes and press **Return** (Mac) or **Enter** (Windows). Lines starting with `#` are notes; you don't type them.
 
